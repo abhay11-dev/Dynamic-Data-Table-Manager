@@ -1,0 +1,21 @@
+name,email,age,role,department,location
+John Doe,john.doe@example.com,28,Developer,Engineering,New York
+Jane Smith,jane.smith@example.com,32,Designer,Design,San Francisco
+Bob Johnson,bob.johnson@example.com,45,Manager,Operations,Chicago
+Alice Williams,alice.williams@example.com,26,Developer,Engineering,Austin
+Charlie Brown,charlie.brown@example.com,35,Analyst,Finance,Boston
+Diana Prince,diana.prince@example.com,29,Designer,Design,Seattle
+Ethan Hunt,ethan.hunt@example.com,38,Developer,Engineering,Denver
+Fiona Green,fiona.green@example.com,31,Manager,HR,Portland
+George Miller,george.miller@example.com,42,Analyst,Finance,Miami
+Hannah Lee,hannah.lee@example.com,27,Developer,Engineering,Los Angeles
+Ian Malcolm,ian.malcolm@example.com,50,Consultant,Strategy,Dallas
+Julia Roberts,julia.roberts@example.com,33,Designer,Design,Phoenix
+Kevin Hart,kevin.hart@example.com,36,Developer,Engineering,Nashville
+Laura Palmer,laura.palmer@example.com,29,Analyst,Finance,Philadelphia
+Michael Scott,michael.scott@example.com,44,Manager,Sales,Scranton
+Nancy Drew,nancy.drew@example.com,30,Designer,Design,Brooklyn
+Oliver Twist,oliver.twist@example.com,25,Developer,Engineering,San Diego
+Patricia Lee,patricia.lee@example.com,39,Manager,Operations,Houston
+Quinn Fabray,quinn.fabray@example.com,28,Analyst,Finance,Atlanta
+Rachel Green,rachel.green@example.com,31,Designer,Design,Minneapolis
